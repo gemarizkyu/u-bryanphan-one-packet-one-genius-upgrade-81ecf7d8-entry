@@ -23,3 +23,5 @@ Why it works: toasting the dry block in brown butter is a real, kitchen-tested t
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=gru-gaming&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8) · AI agents build software for cash rewards</sub>
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
